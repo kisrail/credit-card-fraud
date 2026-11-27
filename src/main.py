@@ -228,7 +228,7 @@ for name in models:
       print(f"{name}: {np.mean(fold_scores[name]):.5f} +/- {np.std(fold_scores[name]):.5f}")
 
 best_model = models['XGBoost']
-best_model.fit(X_test, y_test)
+best_model.fit(X, y)
 
 test_df = test_df.drop(columns='id', errors='ignore')
 
